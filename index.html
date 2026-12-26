@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Task Manager</h2>
+            <ul>
+                <li>Dashboard</li>
+                <li>All Tasks</li>
+                <li>Pending Tasks</li>
+                <li>Completed Tasks</li>
+            </ul>
+
+        </aside>
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header>
+                <h1>Dashboard</h1>
+                <p>Manage your daily tasks easily!</p>
+            </header>
+
+
+            <!-- Task Statistics -->
+            <section class="task-stats">
+
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Tasks</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+            </section>
+
+
+            <!-- Add Task Section -->
+            <section class="add-task">
+
+                <h2>Add New Task</h2>
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task"
+                >
+
+                <button id="addTaskBtn">Add Task</button>
+
+            </section>
+
+        <!-- Task List Section -->
+
+<section class="task-list">
+
+    <h2>My Tasks</h2>
+
+    <!-- Search and Filter -->
+
+    <div class="task-controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your tasks..."
+        >
+
+        <select id="filterTasks">
+            <option value="all">All Tasks</option>
+            <option value="pending">Pending Tasks</option>
+            <option value="completed">Completed Tasks</option>
+        </select>
+
+    </div>
+
+    <div id="taskContainer">
+        <p>No tasks available. Add your first task!</p>
+    </div>
+
+</section>
+       
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
